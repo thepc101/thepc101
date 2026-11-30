@@ -11,7 +11,7 @@
 
 <!-- ======================= DYNAMIC TYPING BANNER ======================= -->
 <a href="https://thepc101.github.io" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=818CF8&center=true&vCenter=true&width=700&lines=Building+AI+that+actually+solves+real+human+problems;Full-stack+engineer%2C+robotics+builder+%26+student+founder;Shipping+from+the+midnight+lab+across+Health%2C+Ed+%26+Wellbeing;Hacking+hardware+with+Raspberry+Pi%2C+Arduino+%26+OpenCV;Zero+fluff.+High+utility.+Made+with+intent." alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=818CF8&center=true&vCenter=true&width=700&lines=Building+AI+that+actually+solves+real+human+problems;Full-stack+engineer%2C+robotics+builder+%26+student+founder;Shipping+across+Health%2C+Ed+%26+Wellbeing;Hacking+hardware+with+Raspberry+Pi%2C;Zero+fluff.+High+utility.+Made+with+intent." alt="Typing Animation" />
 </a>
 
 <br/><br/>
