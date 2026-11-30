@@ -44,9 +44,8 @@ pranav@tokyo-midnight-box:~$ neofetch --profile
 
 ```yaml
 identity:
-  name: Pranav (プラナフ)
+  name: Pranav 
   role: Student Founder, Applied AI & Robotics Engineer
-  vibe: "Midnight Tokyo Lab • Deep work, hardware hacking & shipping impactful AI"
   mission: "Building software and hardware that replaces friction with real human utility."
   primary_focus: [Healthcare, Education, Robotics & Embedded, Emotional Wellbeing, Internal Tooling]
 
