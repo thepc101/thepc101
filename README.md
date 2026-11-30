@@ -2,9 +2,7 @@
 
 <!-- ======================= MIDNIGHT TOKYO CITY BANNER ======================= -->
 <!-- Option 1 (Default): Animated Vector Midnight Tokyo Skyline (Zero load time, infinite resolution) -->
-<a href="https://thepc101.github.io" target="_blank">
-  <img src="./banner.svg" width="100%" alt="Midnight Tokyo City Banner - Pranav" />
-</a>
+
 
 <!-- Option 2: Cinematic Anime Midnight Tokyo Wallpaper (To use this instead, uncomment below): -->
 <a href="https://thepc101.github.io" target="_blank"><img src="./tokyo_midnight_banner_wide.jpg" width="100%" alt="Tokyo Midnight Skyline" /></a>
