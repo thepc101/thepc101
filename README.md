@@ -35,27 +35,8 @@
 
 ---
 
-<!-- ======================= FOUNDER TERMINAL ======================= -->
-### ⚡ Executive Profile
 
-```bash
-pranav@tokyo-midnight-box:~$ neofetch --profile
-```
 
-```yaml
-identity:
-  name: Pranav 
-  role: Student Founder, Applied AI & Robotics Engineer
-  mission: "Building software and hardware that replaces friction with real human utility."
-  primary_focus: [Healthcare, Education, Robotics & Embedded, Emotional Wellbeing, Internal Tooling]
-
-current_status:
-  shipping: "6+ production AI products, native tools, and embedded robotics prototypes"
-  open_for: "Client consulting, AI automation, bespoke tools & robotics collaborations"
-  core_philosophy: "Made with intent, not templates."
-```
-
----
 
 ### 🚀 Flagship Ventures & Products
 
