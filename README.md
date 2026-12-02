@@ -207,7 +207,7 @@ I design and build end-to-end bespoke software for businesses and teams looking 
 
 <div align="center">
 
-### *"Made with intent, not templates."*
+
 
 <p align="center">
   <a href="https://thepc101.github.io">Portfolio</a> &nbsp;•&nbsp; 
@@ -215,6 +215,6 @@ I design and build end-to-end bespoke software for businesses and teams looking 
   <a href="https://github.com/thepc101">GitHub</a>
 </p>
 
-<sub>© Pranav • 東京 // 深夜開発室 (Tokyo Midnight Lab)</sub>
+<sub>thx for reading</sub>
 
 </div>
