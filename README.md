@@ -5,7 +5,7 @@
 
 
 <!-- Option 2: Cinematic Anime Midnight Tokyo Wallpaper (To use this instead, uncomment below): -->
-<a href="https://thepc101.github.io" target="_blank"><img src="./tokyo_midnight_banner_wide.jpg" width="100%" alt="Tokyo Midnight Skyline" /></a>
+<a href="https://github.com/thepc101/grauque" target="_blank"><img src="grauque-quick-prompt.png" width="100%" alt="Grauque" /></a>
 
 <br/><br/>
 
